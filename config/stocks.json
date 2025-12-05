@@ -1,0 +1,15 @@
+{
+    "daily_stocks": [
+        "AAPL",
+        "GOOGL",
+        "MSFT",
+        "AMZN",
+        "TSLA",
+        "META",
+        "NVDA"
+    ],
+    "hourly_stocks": [
+        "AAPL",
+        "TSLA"
+    ]
+}
